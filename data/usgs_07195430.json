@@ -4,13 +4,13 @@
   "scope": "javax.xml.bind.JAXBElement$GlobalScope",
   "value": {
     "queryInfo": {
-      "queryURL": "http://nwis.waterservices.usgs.gov/nwis/iv/format=json&sites=07195430&parameterCd=00060,00065&startDT=2024-12-19T07:09Z&endDT=2026-12-19T07:09Z",
+      "queryURL": "http://nwis.waterservices.usgs.gov/nwis/iv/format=json&sites=07195430&parameterCd=00060,00065&startDT=2024-12-20T07:18Z&endDT=2026-12-20T07:18Z",
       "criteria": {
         "locationParam": "[ALL:07195430]",
         "variableParam": "[00060, 00065]",
         "timeParam": {
-          "beginDateTime": "2024-12-19T07:09:00.000",
-          "endDateTime": "2026-12-19T07:09:00.000"
+          "beginDateTime": "2024-12-20T07:18:00.000",
+          "endDateTime": "2026-12-20T07:18:00.000"
         },
         "parameter": []
       },
@@ -20,7 +20,7 @@
           "title": "filter:sites"
         },
         {
-          "value": "[mode=RANGE, modifiedSince=null] interval={INTERVAL[2024-12-19T07:09:00.000Z/2026-12-19T07:09:00.000Z]}",
+          "value": "[mode=RANGE, modifiedSince=null] interval={INTERVAL[2024-12-20T07:18:00.000Z/2026-12-20T07:18:00.000Z]}",
           "title": "filter:timeRange"
         },
         {
@@ -28,11 +28,11 @@
           "title": "filter:methodId"
         },
         {
-          "value": "2026-12-19T07:09:52.449Z",
+          "value": "2026-12-20T07:18:17.385Z",
           "title": "requestDT"
         },
         {
-          "value": "2faafc00-fb7b-11f1-85f1-4cd98f86fad9",
+          "value": "870bda80-fc45-11f1-a458-4cd98f8df011",
           "title": "requestId"
         },
         {
@@ -40,7 +40,7 @@
           "title": "disclaimer"
         },
         {
-          "value": "nadww02",
+          "value": "nadww01",
           "title": "server"
         }
       ]
@@ -128,685 +128,6 @@
         "values": [
           {
             "value": [
-              {
-                "value": "822",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T01:15:00.000-06:00"
-              },
-              {
-                "value": "817",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T01:30:00.000-06:00"
-              },
-              {
-                "value": "811",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T01:45:00.000-06:00"
-              },
-              {
-                "value": "806",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T02:00:00.000-06:00"
-              },
-              {
-                "value": "806",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T02:15:00.000-06:00"
-              },
-              {
-                "value": "801",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T02:30:00.000-06:00"
-              },
-              {
-                "value": "801",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T02:45:00.000-06:00"
-              },
-              {
-                "value": "796",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T03:00:00.000-06:00"
-              },
-              {
-                "value": "790",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T03:15:00.000-06:00"
-              },
-              {
-                "value": "780",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T03:30:00.000-06:00"
-              },
-              {
-                "value": "780",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T03:45:00.000-06:00"
-              },
-              {
-                "value": "780",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T04:00:00.000-06:00"
-              },
-              {
-                "value": "780",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T04:15:00.000-06:00"
-              },
-              {
-                "value": "769",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T04:30:00.000-06:00"
-              },
-              {
-                "value": "764",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T04:45:00.000-06:00"
-              },
-              {
-                "value": "759",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T05:00:00.000-06:00"
-              },
-              {
-                "value": "754",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T05:15:00.000-06:00"
-              },
-              {
-                "value": "749",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T05:30:00.000-06:00"
-              },
-              {
-                "value": "754",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T05:45:00.000-06:00"
-              },
-              {
-                "value": "749",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T06:00:00.000-06:00"
-              },
-              {
-                "value": "749",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T06:15:00.000-06:00"
-              },
-              {
-                "value": "739",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T06:30:00.000-06:00"
-              },
-              {
-                "value": "739",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T06:45:00.000-06:00"
-              },
-              {
-                "value": "734",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T07:00:00.000-06:00"
-              },
-              {
-                "value": "734",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T07:15:00.000-06:00"
-              },
-              {
-                "value": "729",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T07:30:00.000-06:00"
-              },
-              {
-                "value": "723",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T07:45:00.000-06:00"
-              },
-              {
-                "value": "718",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T08:00:00.000-06:00"
-              },
-              {
-                "value": "724",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T08:15:00.000-06:00"
-              },
-              {
-                "value": "719",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T08:30:00.000-06:00"
-              },
-              {
-                "value": "714",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T08:45:00.000-06:00"
-              },
-              {
-                "value": "714",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T09:00:00.000-06:00"
-              },
-              {
-                "value": "709",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T09:15:00.000-06:00"
-              },
-              {
-                "value": "709",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T09:30:00.000-06:00"
-              },
-              {
-                "value": "709",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T09:45:00.000-06:00"
-              },
-              {
-                "value": "709",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T10:00:00.000-06:00"
-              },
-              {
-                "value": "704",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T10:15:00.000-06:00"
-              },
-              {
-                "value": "699",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T10:30:00.000-06:00"
-              },
-              {
-                "value": "704",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T10:45:00.000-06:00"
-              },
-              {
-                "value": "699",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T11:00:00.000-06:00"
-              },
-              {
-                "value": "699",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T11:15:00.000-06:00"
-              },
-              {
-                "value": "694",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T11:30:00.000-06:00"
-              },
-              {
-                "value": "689",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T11:45:00.000-06:00"
-              },
-              {
-                "value": "689",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T12:00:00.000-06:00"
-              },
-              {
-                "value": "689",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T12:15:00.000-06:00"
-              },
-              {
-                "value": "684",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T12:30:00.000-06:00"
-              },
-              {
-                "value": "684",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T12:45:00.000-06:00"
-              },
-              {
-                "value": "684",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T13:00:00.000-06:00"
-              },
-              {
-                "value": "684",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T13:15:00.000-06:00"
-              },
-              {
-                "value": "679",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T13:30:00.000-06:00"
-              },
-              {
-                "value": "670",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T13:45:00.000-06:00"
-              },
-              {
-                "value": "670",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T14:00:00.000-06:00"
-              },
-              {
-                "value": "670",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T14:15:00.000-06:00"
-              },
-              {
-                "value": "665",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T14:30:00.000-06:00"
-              },
-              {
-                "value": "665",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T14:45:00.000-06:00"
-              },
-              {
-                "value": "665",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T15:00:00.000-06:00"
-              },
-              {
-                "value": "660",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T15:15:00.000-06:00"
-              },
-              {
-                "value": "665",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T15:30:00.000-06:00"
-              },
-              {
-                "value": "660",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T15:45:00.000-06:00"
-              },
-              {
-                "value": "660",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T16:00:00.000-06:00"
-              },
-              {
-                "value": "660",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T16:15:00.000-06:00"
-              },
-              {
-                "value": "655",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T16:30:00.000-06:00"
-              },
-              {
-                "value": "655",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T16:45:00.000-06:00"
-              },
-              {
-                "value": "655",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T17:00:00.000-06:00"
-              },
-              {
-                "value": "651",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T17:15:00.000-06:00"
-              },
-              {
-                "value": "646",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T17:30:00.000-06:00"
-              },
-              {
-                "value": "646",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T17:45:00.000-06:00"
-              },
-              {
-                "value": "646",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T18:00:00.000-06:00"
-              },
-              {
-                "value": "641",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T18:15:00.000-06:00"
-              },
-              {
-                "value": "636",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T18:30:00.000-06:00"
-              },
-              {
-                "value": "637",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T18:45:00.000-06:00"
-              },
-              {
-                "value": "632",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T19:00:00.000-06:00"
-              },
-              {
-                "value": "637",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T19:15:00.000-06:00"
-              },
-              {
-                "value": "632",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T19:30:00.000-06:00"
-              },
-              {
-                "value": "627",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T19:45:00.000-06:00"
-              },
-              {
-                "value": "623",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T20:00:00.000-06:00"
-              },
-              {
-                "value": "623",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T20:15:00.000-06:00"
-              },
-              {
-                "value": "618",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T20:30:00.000-06:00"
-              },
-              {
-                "value": "618",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T20:45:00.000-06:00"
-              },
-              {
-                "value": "618",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T21:00:00.000-06:00"
-              },
-              {
-                "value": "613",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T21:15:00.000-06:00"
-              },
-              {
-                "value": "613",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T21:30:00.000-06:00"
-              },
-              {
-                "value": "613",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T21:45:00.000-06:00"
-              },
-              {
-                "value": "613",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T22:00:00.000-06:00"
-              },
-              {
-                "value": "613",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T22:15:00.000-06:00"
-              },
-              {
-                "value": "609",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T22:30:00.000-06:00"
-              },
-              {
-                "value": "609",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T22:45:00.000-06:00"
-              },
-              {
-                "value": "609",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T23:00:00.000-06:00"
-              },
-              {
-                "value": "609",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T23:15:00.000-06:00"
-              },
-              {
-                "value": "604",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T23:30:00.000-06:00"
-              },
-              {
-                "value": "609",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T23:45:00.000-06:00"
-              },
-              {
-                "value": "609",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T00:00:00.000-06:00"
-              },
-              {
-                "value": "609",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T00:15:00.000-06:00"
-              },
-              {
-                "value": "604",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T00:30:00.000-06:00"
-              },
-              {
-                "value": "604",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T00:45:00.000-06:00"
-              },
-              {
-                "value": "604",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T01:00:00.000-06:00"
-              },
-              {
-                "value": "600",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T01:15:00.000-06:00"
-              },
               {
                 "value": "605",
                 "qualifiers": [
@@ -192056,685 +191377,6 @@
         "values": [
           {
             "value": [
-              {
-                "value": "4.01",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T01:15:00.000-06:00"
-              },
-              {
-                "value": "4.00",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T01:30:00.000-06:00"
-              },
-              {
-                "value": "3.99",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T01:45:00.000-06:00"
-              },
-              {
-                "value": "3.98",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T02:00:00.000-06:00"
-              },
-              {
-                "value": "3.98",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T02:15:00.000-06:00"
-              },
-              {
-                "value": "3.97",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T02:30:00.000-06:00"
-              },
-              {
-                "value": "3.97",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T02:45:00.000-06:00"
-              },
-              {
-                "value": "3.96",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T03:00:00.000-06:00"
-              },
-              {
-                "value": "3.95",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T03:15:00.000-06:00"
-              },
-              {
-                "value": "3.93",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T03:30:00.000-06:00"
-              },
-              {
-                "value": "3.93",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T03:45:00.000-06:00"
-              },
-              {
-                "value": "3.93",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T04:00:00.000-06:00"
-              },
-              {
-                "value": "3.93",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T04:15:00.000-06:00"
-              },
-              {
-                "value": "3.91",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T04:30:00.000-06:00"
-              },
-              {
-                "value": "3.90",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T04:45:00.000-06:00"
-              },
-              {
-                "value": "3.89",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T05:00:00.000-06:00"
-              },
-              {
-                "value": "3.88",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T05:15:00.000-06:00"
-              },
-              {
-                "value": "3.87",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T05:30:00.000-06:00"
-              },
-              {
-                "value": "3.88",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T05:45:00.000-06:00"
-              },
-              {
-                "value": "3.87",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T06:00:00.000-06:00"
-              },
-              {
-                "value": "3.87",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T06:15:00.000-06:00"
-              },
-              {
-                "value": "3.85",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T06:30:00.000-06:00"
-              },
-              {
-                "value": "3.85",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T06:45:00.000-06:00"
-              },
-              {
-                "value": "3.84",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T07:00:00.000-06:00"
-              },
-              {
-                "value": "3.84",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T07:15:00.000-06:00"
-              },
-              {
-                "value": "3.83",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T07:30:00.000-06:00"
-              },
-              {
-                "value": "3.82",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T07:45:00.000-06:00"
-              },
-              {
-                "value": "3.81",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T08:00:00.000-06:00"
-              },
-              {
-                "value": "3.82",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T08:15:00.000-06:00"
-              },
-              {
-                "value": "3.81",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T08:30:00.000-06:00"
-              },
-              {
-                "value": "3.80",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T08:45:00.000-06:00"
-              },
-              {
-                "value": "3.80",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T09:00:00.000-06:00"
-              },
-              {
-                "value": "3.79",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T09:15:00.000-06:00"
-              },
-              {
-                "value": "3.79",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T09:30:00.000-06:00"
-              },
-              {
-                "value": "3.79",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T09:45:00.000-06:00"
-              },
-              {
-                "value": "3.79",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T10:00:00.000-06:00"
-              },
-              {
-                "value": "3.78",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T10:15:00.000-06:00"
-              },
-              {
-                "value": "3.77",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T10:30:00.000-06:00"
-              },
-              {
-                "value": "3.78",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T10:45:00.000-06:00"
-              },
-              {
-                "value": "3.77",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T11:00:00.000-06:00"
-              },
-              {
-                "value": "3.77",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T11:15:00.000-06:00"
-              },
-              {
-                "value": "3.76",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T11:30:00.000-06:00"
-              },
-              {
-                "value": "3.75",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T11:45:00.000-06:00"
-              },
-              {
-                "value": "3.75",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T12:00:00.000-06:00"
-              },
-              {
-                "value": "3.75",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T12:15:00.000-06:00"
-              },
-              {
-                "value": "3.74",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T12:30:00.000-06:00"
-              },
-              {
-                "value": "3.74",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T12:45:00.000-06:00"
-              },
-              {
-                "value": "3.74",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T13:00:00.000-06:00"
-              },
-              {
-                "value": "3.74",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T13:15:00.000-06:00"
-              },
-              {
-                "value": "3.73",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T13:30:00.000-06:00"
-              },
-              {
-                "value": "3.71",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T13:45:00.000-06:00"
-              },
-              {
-                "value": "3.71",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T14:00:00.000-06:00"
-              },
-              {
-                "value": "3.71",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T14:15:00.000-06:00"
-              },
-              {
-                "value": "3.70",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T14:30:00.000-06:00"
-              },
-              {
-                "value": "3.70",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T14:45:00.000-06:00"
-              },
-              {
-                "value": "3.70",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T15:00:00.000-06:00"
-              },
-              {
-                "value": "3.69",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T15:15:00.000-06:00"
-              },
-              {
-                "value": "3.70",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T15:30:00.000-06:00"
-              },
-              {
-                "value": "3.69",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T15:45:00.000-06:00"
-              },
-              {
-                "value": "3.69",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T16:00:00.000-06:00"
-              },
-              {
-                "value": "3.69",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T16:15:00.000-06:00"
-              },
-              {
-                "value": "3.68",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T16:30:00.000-06:00"
-              },
-              {
-                "value": "3.68",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T16:45:00.000-06:00"
-              },
-              {
-                "value": "3.68",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T17:00:00.000-06:00"
-              },
-              {
-                "value": "3.67",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T17:15:00.000-06:00"
-              },
-              {
-                "value": "3.66",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T17:30:00.000-06:00"
-              },
-              {
-                "value": "3.66",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T17:45:00.000-06:00"
-              },
-              {
-                "value": "3.66",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T18:00:00.000-06:00"
-              },
-              {
-                "value": "3.65",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T18:15:00.000-06:00"
-              },
-              {
-                "value": "3.64",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T18:30:00.000-06:00"
-              },
-              {
-                "value": "3.64",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T18:45:00.000-06:00"
-              },
-              {
-                "value": "3.63",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T19:00:00.000-06:00"
-              },
-              {
-                "value": "3.64",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T19:15:00.000-06:00"
-              },
-              {
-                "value": "3.63",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T19:30:00.000-06:00"
-              },
-              {
-                "value": "3.62",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T19:45:00.000-06:00"
-              },
-              {
-                "value": "3.61",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T20:00:00.000-06:00"
-              },
-              {
-                "value": "3.61",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T20:15:00.000-06:00"
-              },
-              {
-                "value": "3.60",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T20:30:00.000-06:00"
-              },
-              {
-                "value": "3.60",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T20:45:00.000-06:00"
-              },
-              {
-                "value": "3.60",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T21:00:00.000-06:00"
-              },
-              {
-                "value": "3.59",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T21:15:00.000-06:00"
-              },
-              {
-                "value": "3.59",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T21:30:00.000-06:00"
-              },
-              {
-                "value": "3.59",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T21:45:00.000-06:00"
-              },
-              {
-                "value": "3.59",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T22:00:00.000-06:00"
-              },
-              {
-                "value": "3.59",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T22:15:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T22:30:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T22:45:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T23:00:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T23:15:00.000-06:00"
-              },
-              {
-                "value": "3.57",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T23:30:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-19T23:45:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T00:00:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T00:15:00.000-06:00"
-              },
-              {
-                "value": "3.57",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T00:30:00.000-06:00"
-              },
-              {
-                "value": "3.57",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T00:45:00.000-06:00"
-              },
-              {
-                "value": "3.57",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T01:00:00.000-06:00"
-              },
-              {
-                "value": "3.56",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-20T01:15:00.000-06:00"
-              },
               {
                 "value": "3.57",
                 "qualifiers": [
@@ -681838,6 +680480,650 @@
                   "P"
                 ],
                 "dateTime": "2026-12-18T23:15:00.000-06:00"
+              },
+              {
+                "value": "2.95",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-18T23:30:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-18T23:45:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T00:00:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T00:15:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T00:30:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T00:45:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T01:00:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T01:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T01:30:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T01:45:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T02:00:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T02:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T02:30:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T02:45:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T03:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T03:15:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T03:30:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T03:45:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T04:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T04:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T04:30:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T04:45:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T05:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T05:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T05:30:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T05:45:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T06:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T06:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T06:30:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T06:45:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T07:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T07:15:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T07:30:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T07:45:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T08:00:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T08:15:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T08:30:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T08:45:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T09:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T09:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T09:30:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T09:45:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T10:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T10:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T10:30:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T10:45:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T11:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T11:15:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T11:30:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T11:45:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T12:00:00.000-06:00"
+              },
+              {
+                "value": "2.94",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T12:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T12:30:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T12:45:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T13:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T13:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T13:30:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T13:45:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T14:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T14:15:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T14:30:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T14:45:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T15:00:00.000-06:00"
+              },
+              {
+                "value": "2.93",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T15:15:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T15:30:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T15:45:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T16:00:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T16:15:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T16:30:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T16:45:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T17:00:00.000-06:00"
+              },
+              {
+                "value": "2.92",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T17:15:00.000-06:00"
+              },
+              {
+                "value": "2.91",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T17:30:00.000-06:00"
+              },
+              {
+                "value": "2.91",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T17:45:00.000-06:00"
+              },
+              {
+                "value": "2.91",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T18:00:00.000-06:00"
+              },
+              {
+                "value": "2.91",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T18:15:00.000-06:00"
+              },
+              {
+                "value": "2.91",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T18:30:00.000-06:00"
+              },
+              {
+                "value": "2.91",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T18:45:00.000-06:00"
+              },
+              {
+                "value": "2.90",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T19:00:00.000-06:00"
+              },
+              {
+                "value": "2.90",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T19:15:00.000-06:00"
+              },
+              {
+                "value": "2.89",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T19:30:00.000-06:00"
+              },
+              {
+                "value": "2.90",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T19:45:00.000-06:00"
+              },
+              {
+                "value": "2.90",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T20:00:00.000-06:00"
+              },
+              {
+                "value": "2.89",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T20:15:00.000-06:00"
+              },
+              {
+                "value": "2.90",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T20:30:00.000-06:00"
+              },
+              {
+                "value": "2.89",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T20:45:00.000-06:00"
+              },
+              {
+                "value": "2.89",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T21:00:00.000-06:00"
+              },
+              {
+                "value": "2.89",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T21:15:00.000-06:00"
+              },
+              {
+                "value": "2.89",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T21:30:00.000-06:00"
+              },
+              {
+                "value": "2.89",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T21:45:00.000-06:00"
+              },
+              {
+                "value": "2.88",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T22:00:00.000-06:00"
+              },
+              {
+                "value": "2.88",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-19T22:15:00.000-06:00"
               }
             ],
             "qualifier": [
