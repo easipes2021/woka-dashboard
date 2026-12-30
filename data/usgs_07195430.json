@@ -4,13 +4,13 @@
   "scope": "javax.xml.bind.JAXBElement$GlobalScope",
   "value": {
     "queryInfo": {
-      "queryURL": "http://nwis.waterservices.usgs.gov/nwis/iv/format=json&sites=07195430&parameterCd=00060,00065&startDT=2024-12-30T08:46Z&endDT=2026-12-30T08:46Z",
+      "queryURL": "http://nwis.waterservices.usgs.gov/nwis/iv/format=json&sites=07195430&parameterCd=00060,00065&startDT=2024-12-30T10:02Z&endDT=2026-12-30T10:02Z",
       "criteria": {
         "locationParam": "[ALL:07195430]",
         "variableParam": "[00060, 00065]",
         "timeParam": {
-          "beginDateTime": "2024-12-30T08:46:00.000",
-          "endDateTime": "2026-12-30T08:46:00.000"
+          "beginDateTime": "2024-12-30T10:02:00.000",
+          "endDateTime": "2026-12-30T10:02:00.000"
         },
         "parameter": []
       },
@@ -20,7 +20,7 @@
           "title": "filter:sites"
         },
         {
-          "value": "[mode=RANGE, modifiedSince=null] interval={INTERVAL[2024-12-30T08:46:00.000Z/2026-12-30T08:46:00.000Z]}",
+          "value": "[mode=RANGE, modifiedSince=null] interval={INTERVAL[2024-12-30T10:02:00.000Z/2026-12-30T10:02:00.000Z]}",
           "title": "filter:timeRange"
         },
         {
@@ -28,11 +28,11 @@
           "title": "filter:methodId"
         },
         {
-          "value": "2026-12-30T08:46:56.823Z",
+          "value": "2026-12-30T10:02:49.445Z",
           "title": "requestDT"
         },
         {
-          "value": "91cf2d60-042d-11f2-996e-4cd98f8df011",
+          "value": "2b622a40-0438-11f2-996e-4cd98f8df011",
           "title": "requestId"
         },
         {
@@ -128,41 +128,6 @@
         "values": [
           {
             "value": [
-              {
-                "value": "625",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T03:00:00.000-06:00"
-              },
-              {
-                "value": "620",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T03:15:00.000-06:00"
-              },
-              {
-                "value": "620",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T03:30:00.000-06:00"
-              },
-              {
-                "value": "620",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T03:45:00.000-06:00"
-              },
-              {
-                "value": "625",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T04:00:00.000-06:00"
-              },
               {
                 "value": "620",
                 "qualifiers": [
@@ -184615,41 +184580,6 @@
         "values": [
           {
             "value": [
-              {
-                "value": "3.59",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T03:00:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T03:15:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T03:30:00.000-06:00"
-              },
-              {
-                "value": "3.58",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T03:45:00.000-06:00"
-              },
-              {
-                "value": "3.59",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2024-12-30T04:00:00.000-06:00"
-              },
               {
                 "value": "3.58",
                 "qualifiers": [
@@ -674376,6 +674306,34 @@
                   "P"
                 ],
                 "dateTime": "2026-12-30T00:15:00.000-06:00"
+              },
+              {
+                "value": "2.63",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-30T00:30:00.000-06:00"
+              },
+              {
+                "value": "2.63",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-30T00:45:00.000-06:00"
+              },
+              {
+                "value": "2.62",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-30T01:00:00.000-06:00"
+              },
+              {
+                "value": "2.63",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2026-12-30T01:15:00.000-06:00"
               }
             ],
             "qualifier": [
