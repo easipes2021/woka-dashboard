@@ -4,13 +4,13 @@
   "scope": "javax.xml.bind.JAXBElement$GlobalScope",
   "value": {
     "queryInfo": {
-      "queryURL": "http://nwis.waterservices.usgs.gov/nwis/iv/format=json&sites=07195430&parameterCd=00060,00065&startDT=2025-01-01T08:59Z&endDT=2027-01-01T08:59Z",
+      "queryURL": "http://nwis.waterservices.usgs.gov/nwis/iv/format=json&sites=07195430&parameterCd=00060,00065&startDT=2025-01-01T10:26Z&endDT=2027-01-01T10:26Z",
       "criteria": {
         "locationParam": "[ALL:07195430]",
         "variableParam": "[00060, 00065]",
         "timeParam": {
-          "beginDateTime": "2025-01-01T08:59:00.000",
-          "endDateTime": "2027-01-01T08:59:00.000"
+          "beginDateTime": "2025-01-01T10:26:00.000",
+          "endDateTime": "2027-01-01T10:26:00.000"
         },
         "parameter": []
       },
@@ -20,7 +20,7 @@
           "title": "filter:sites"
         },
         {
-          "value": "[mode=RANGE, modifiedSince=null] interval={INTERVAL[2025-01-01T08:59:00.000Z/2027-01-01T08:59:00.000Z]}",
+          "value": "[mode=RANGE, modifiedSince=null] interval={INTERVAL[2025-01-01T10:26:00.000Z/2027-01-01T10:26:00.000Z]}",
           "title": "filter:timeRange"
         },
         {
@@ -28,11 +28,11 @@
           "title": "filter:methodId"
         },
         {
-          "value": "2027-01-01T08:59:17.902Z",
+          "value": "2027-01-01T10:26:23.993Z",
           "title": "requestDT"
         },
         {
-          "value": "a05a5bd0-05c1-11f2-9746-4cd98f8df011",
+          "value": "cb588f80-05cd-11f2-85f1-4cd98f86fad9",
           "title": "requestId"
         },
         {
@@ -40,7 +40,7 @@
           "title": "disclaimer"
         },
         {
-          "value": "nadww01",
+          "value": "nadww02",
           "title": "server"
         }
       ]
@@ -128,48 +128,6 @@
         "values": [
           {
             "value": [
-              {
-                "value": "526",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T03:00:00.000-06:00"
-              },
-              {
-                "value": "522",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T03:15:00.000-06:00"
-              },
-              {
-                "value": "526",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T03:30:00.000-06:00"
-              },
-              {
-                "value": "522",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T03:45:00.000-06:00"
-              },
-              {
-                "value": "518",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T04:00:00.000-06:00"
-              },
-              {
-                "value": "522",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T04:15:00.000-06:00"
-              },
               {
                 "value": "522",
                 "qualifiers": [
@@ -183271,48 +183229,6 @@
         "values": [
           {
             "value": [
-              {
-                "value": "3.37",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T03:00:00.000-06:00"
-              },
-              {
-                "value": "3.36",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T03:15:00.000-06:00"
-              },
-              {
-                "value": "3.37",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T03:30:00.000-06:00"
-              },
-              {
-                "value": "3.36",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T03:45:00.000-06:00"
-              },
-              {
-                "value": "3.35",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T04:00:00.000-06:00"
-              },
-              {
-                "value": "3.36",
-                "qualifiers": [
-                  "A"
-                ],
-                "dateTime": "2025-01-01T04:15:00.000-06:00"
-              },
               {
                 "value": "3.36",
                 "qualifiers": [
@@ -673032,6 +672948,62 @@
                   "P"
                 ],
                 "dateTime": "2027-01-01T00:15:00.000-06:00"
+              },
+              {
+                "value": "2.60",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2027-01-01T00:30:00.000-06:00"
+              },
+              {
+                "value": "2.60",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2027-01-01T00:45:00.000-06:00"
+              },
+              {
+                "value": "2.60",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2027-01-01T01:00:00.000-06:00"
+              },
+              {
+                "value": "2.61",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2027-01-01T01:15:00.000-06:00"
+              },
+              {
+                "value": "2.60",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2027-01-01T01:30:00.000-06:00"
+              },
+              {
+                "value": "2.60",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2027-01-01T01:45:00.000-06:00"
+              },
+              {
+                "value": "2.60",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2027-01-01T02:00:00.000-06:00"
+              },
+              {
+                "value": "2.60",
+                "qualifiers": [
+                  "P"
+                ],
+                "dateTime": "2027-01-01T02:15:00.000-06:00"
               }
             ],
             "qualifier": [
